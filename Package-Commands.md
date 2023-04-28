@@ -32,7 +32,7 @@ Consider the following example structure:
       * `circle`
         * `ParticleCreateCircle.java` (implements Command)
 
-In this example, the command framework will register the following commands and subcommands based on the package structure:
+The command framework will register the following commands and subcommands based on the package structure:
 * **/particle**: The behavior for this command is defined in the `Particle.java` class.
 * **/particle create**: This subcommand's behavior is defined in the `ParticleCreate.java` class.
 * **/particle create circle**: This subcommand's behavior is defined in the `ParticleCreateCircle.java` class.
