@@ -13,8 +13,7 @@ To register a command, create a new package within the command package. The pack
 To configure a command, create a class inside the command package that implements the [`Command`](https://github.com/ColinGrime/Midnight/blob/master/midnight/src/main/java/me/colingrimes/midnight/command/Command.java) interface. This allows you to define the command behavior, tab completion, and configure various options using the [`CommandProperties`](https://github.com/ColinGrime/Midnight/blob/master/midnight/src/main/java/me/colingrimes/midnight/command/util/CommandProperties.java) class.
 
 #### 4. Subcommands / Arguments
-To create a subcommand for a command, create another package within the parent command package. The package name will define the subcommand.   
-For example, if you create a package named **create** inside the **particle** package, it will register the **/particle create** subcommand.
+To create a subcommand for a command, create another package within the parent command package. The package name will define the subcommand. For example, if you create a package named **create** inside the **particle** package, it will register the **/particle create** subcommand.
 
 ## Additional Classes
 The framework provides a few classes to help you define command behavior quickly:
