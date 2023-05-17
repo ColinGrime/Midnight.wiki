@@ -1,4 +1,6 @@
-Midnight Channels is a tool designed for Minecraft servers that provides enhanced control over in-game communication. As part of the Midnight library, its purpose is to make managing your server's chat functions easier and more efficient. The main goal of Midnight Channels is to offer a centralized API for all chat-related actions. This allows everything from the creation of chat channels to message filtering and chat logging to be handled in one place, providing a consistent and manageable system for server administrators.
+Midnight Channels is a tool designed for Minecraft servers that provides enhanced control over in-game communication.  
+
+As part of the Midnight library, its purpose is to make managing your server's chat functions easier and more efficient. The main goal of Midnight Channels is to offer a centralized API for all chat-related actions. This allows everything from the creation of chat channels to message filtering and chat logging to be handled in one place, providing a consistent and manageable system for server administrators.
 
 ## Custom Communication Channels
 A key feature of Midnight Channels is that it allows plugins to set up custom communication channels.  
@@ -11,7 +13,7 @@ This functionality provides flexibility in structuring your server's chat:
 
 Midnight Channels also offers customization options for each channel. You can adjust settings to suit your server's needs:
 
-* **Filters**: Choose which filters are applied to each channel, allowing different levels of moderation across different channels.
+* **Filters**: Choose which filters are applied to each channel, allowing different levels of moderation.
 * **Message Format**: Define the format of each channel. You can customize how chat appears in different channels.
 * **Message Logging**: Toggle on or off message logs for each channel.
 
