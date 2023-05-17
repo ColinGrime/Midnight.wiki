@@ -1,5 +1,5 @@
 Midnight Channels offers a high degree of configurability and control over its features.  
-This section will provide an overview of the configuration and permissions associated with the module.
+This section will provide an overview of the configurations, commands, and permissions associated with the module.
 
 ## Configurations
 * [`config.yml`](https://github.com/ColinGrime/Midnight/blob/master/midnight-channels/src/main/resources/config.yml) - This file is where you can set up your database credentials and customize any other option available.
